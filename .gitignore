@@ -1,0 +1,26 @@
+# Données : trop lourdes pour GitHub (limite de 100 Mo par fichier)
+data/**
+!data/**/
+!data/**/.gitkeep
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Modèles entraînés
+*.joblib
+*.pkl
+
+# Secrets et réglages locaux
+.env
+.env.*
+!.env.example
+kaggle.json
+.claude/settings.local.json
+.idea/
+.vscode/
+.DS_Store
